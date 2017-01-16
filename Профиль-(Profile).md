@@ -31,4 +31,6 @@
 
 ![Размер B = 0](/oknosoft/windowbuilder/blob/master/dist/imgs/wiki/rama-b20.png)
 
-<img src="/oknosoft/windowbuilder/blob/master/dist/imgs/wiki/overlay.png" align="left" title="Наложение" >
+При расчете значений `d0` и связанных с ним `d1` и `d2` для профилей вложенных контуров, кроме `ширин` и `размеров В`, вступает в игру размер `sz` примыкающего соединения:
+
+<img src="/oknosoft/windowbuilder/blob/master/dist/imgs/wiki/overlay.png" align="left" title="Наложение" height="300" >
