@@ -27,7 +27,8 @@
 
 <img src="/oknosoft/windowbuilder/blob/master/dist/imgs/wiki/rama0-b0.png" align="left" title="Размер B = 0" height="300" >
 
-
 ![Размер B = 0](/oknosoft/windowbuilder/blob/master/dist/imgs/wiki/rama-b-20.png)
 
 ![Размер B = 0](/oknosoft/windowbuilder/blob/master/dist/imgs/wiki/rama-b20.png)
+
+<img src="/oknosoft/windowbuilder/blob/master/dist/imgs/wiki/overlay.png" align="left" title="Наложение" >
