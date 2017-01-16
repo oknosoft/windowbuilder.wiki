@@ -15,3 +15,5 @@
 | b | [Point](http://paperjs.org/reference/point/) | Координаты начальной точки - первой вершины образующей. Вычисляется, как  `generatrix.firstSegment.point` |
 | e | [Point](http://paperjs.org/reference/point/) | Координаты конечной точки - последней вершины образующей. Вычисляется, как  `generatrix.firstSegment.point` |
 | inset | [CatInserts](Справочник-Вставки) | Вставка, унаследована от [BuilderElement](Элемент-(BuilderElement)), по ней вычисляется номенклатура и сдвиг рёбер относительно образующей |
+| rays | ProfileRays | Опорные точки и лучи |
+| corns | function | Координаты вершин (cornx1...corny4) - свойство только для чтения |
