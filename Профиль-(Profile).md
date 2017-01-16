@@ -1,4 +1,4 @@
-Виртуальный класс `ProfileItem` описывает общие свойства профиля и раскладки
+Виртуальный класс `ProfileItem` описывает базовое поведение профиля и раскладки
 ```
 . BuilderElement          # Абстрактный элемент
 └─ ProfileItem            # Абстрактный профиль
@@ -21,3 +21,12 @@
 | d2 | Число | Расстояние от узла до внутреннего ребра элемента, зависит от `d1` и `width` |
 | rays | ProfileRays | Опорные точки и лучи |
 | corns | function | Координаты вершин (cornx1...corny4) - свойство только для чтения |
+| elm_type | ElmTypes | Тип элемента - свойство только для чтения, вычисляется по слою и концевым соединениям профиля|
+
+![Размер B = -20](/oknosoft/windowbuilder/blob/master/dist/imgs/wiki/rama0-b-20.png)
+
+![Размер B = 0](/oknosoft/windowbuilder/blob/master/dist/imgs/wiki/rama0-b0.png)
+
+![Размер B = 0](/oknosoft/windowbuilder/blob/master/dist/imgs/wiki/rama-b-20.png)
+
+![Размер B = 0](/oknosoft/windowbuilder/blob/master/dist/imgs/wiki/rama-b20.png)
