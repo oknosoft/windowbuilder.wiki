@@ -23,9 +23,10 @@
 | corns | function | Координаты вершин (cornx1...corny4) - свойство только для чтения |
 | elm_type | ElmTypes | Тип элемента - свойство только для чтения, вычисляется по слою и концевым соединениям профиля|
 
-![Размер B = -20](/oknosoft/windowbuilder/blob/master/dist/imgs/wiki/rama0-b-20.png)
+<img src="/oknosoft/windowbuilder/blob/master/dist/imgs/wiki/rama0-b-20.png" align="left" title="Размер B = -20" height="300" >
 
-![Размер B = 0](/oknosoft/windowbuilder/blob/master/dist/imgs/wiki/rama0-b0.png)
+<img src="/oknosoft/windowbuilder/blob/master/dist/imgs/wiki/rama0-b0.png" align="left" title="Размер B = 0" height="300" >
+
 
 ![Размер B = 0](/oknosoft/windowbuilder/blob/master/dist/imgs/wiki/rama-b-20.png)
 
