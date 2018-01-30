@@ -23,14 +23,14 @@
 | corns | function | Координаты вершин (cornx1...corny4) - свойство только для чтения |
 | elm_type | ElmTypes | Тип элемента - свойство только для чтения, вычисляется по слою и концевым соединениям профиля|
 
-<img src="/oknosoft/windowbuilder/blob/master/dist/imgs/wiki/rama0-b-20.png" align="left" title="Размер B = -20" height="300" >
+<img src="/oknosoft/windowbuilder/blob/master/doc/imgs/wiki/rama0-b-20.png" align="left" title="Размер B = -20" height="300" >
 
-<img src="/oknosoft/windowbuilder/blob/master/dist/imgs/wiki/rama0-b0.png" align="left" title="Размер B = 0" height="300" >
+<img src="/oknosoft/windowbuilder/blob/master/doc/imgs/wiki/rama0-b0.png" align="left" title="Размер B = 0" height="300" >
 
-![Размер B = 0](/oknosoft/windowbuilder/blob/master/dist/imgs/wiki/rama-b-20.png)
+![Размер B = 0](/oknosoft/windowbuilder/blob/master/doc/imgs/wiki/rama-b-20.png)
 
-![Размер B = 0](/oknosoft/windowbuilder/blob/master/dist/imgs/wiki/rama-b20.png)
+![Размер B = 0](/oknosoft/windowbuilder/blob/master/doc/imgs/wiki/rama-b20.png)
 
 При расчете значений `d0` и связанных с ним `d1` и `d2` для профилей вложенных контуров, кроме `ширин` и `размеров В`, вступает в игру размер `sz` примыкающего соединения:
 
-<img src="/oknosoft/windowbuilder/blob/master/dist/imgs/wiki/overlay.png" align="left" title="Наложение" height="300" >
+<img src="/oknosoft/windowbuilder/blob/master/doc/imgs/wiki/overlay.png" align="left" title="Наложение" height="300" >
