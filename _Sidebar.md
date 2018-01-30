@@ -1,4 +1,4 @@
-![Заказ дилера](/oknosoft/windowbuilder/blob/master/dist/imgs/fav-okn144.png)  
+![Заказ дилера](/oknosoft/windowbuilder/blob/master/doc/imgs/fav-okn144.png)  
 
 [Назначение и возможности](Назначение)  
 [Обзор структуры](Структура)  
